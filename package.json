@@ -18,7 +18,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "rm -rf dist && tsc && node scripts/build-esm-wrapper.js",
+    "build": "rm -rf dist && npx tsc && mkdir -p dist &&  node scripts/build-esm-wrapper.js",
     "prepare": "npm run build",
     "test": "node test-import.ts",
     "test:esm": "node --input-type=module test-import.ts"
@@ -38,6 +38,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
     "@google/genai": "^1.29.1",
+    "@modelcontextprotocol/sdk": "^1.25.1",
     "@openrouter/ai-sdk-provider": "^0.4.5",
     "@portkey-ai/gateway": "^1.9.15",
     "apify-client": "^2.12.2",
@@ -50,11 +51,11 @@
     "minimist": "^1.2.8",
     "oauth-1.0a": "^2.2.6",
     "openai": "^4.95.0",
-    "portkey-ai": "^1.8.0",
-    "typescript": "^5.8.3"
+    "portkey-ai": "^1.8.0"
   },
   "homepage": "https://github.com/victortaelin/ai-scripts#readme",
   "devDependencies": {
-    "@types/minimist": "^1.2.5"
+    "@types/minimist": "^1.2.5",
+    "typescript": "^5.9.3"
   }
 }

@@ -11,8 +11,28 @@
     "baseUrl": ".",
     "declaration": true,
     "declarationMap": true,
-    "sourceMap": true
+    "sourceMap": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react"
   },
-  "include": ["*.ts", "Vendors/*.ts"],
-  "exclude": ["node_modules", "test-import.ts", "scripts/**/*"]
+  "include": [
+    "*.ts",
+    "Vendors/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "test-import.ts",
+    "scripts/**/*"
+  ]
 }
